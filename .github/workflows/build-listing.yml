@@ -1,0 +1,42 @@
+# Builds the VCC repository listing (index.json + a small page) from every GitHub release and deploys it to GitHub Pages.
+# Needs Settings > Pages > Source: "GitHub Actions".
+name: Build VCC listing
+
+on:
+  workflow_dispatch:
+  workflow_call:
+  release:
+    types: [published, edited, deleted]
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build-listing:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Build listing
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          REPOSITORY: ${{ github.repository }}
+        run: python3 .github/scripts/build_listing.py Website
+
+      - uses: actions/configure-pages@v5
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: Website
+
+      - id: deployment
+        uses: actions/deploy-pages@v4

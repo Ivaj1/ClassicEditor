@@ -1,0 +1,95 @@
+/* Classic Editor: Unity 2022.3 dark theme values for Unity 6's IMGUI style catalog (every value that differs between
+   fresh 2022.3.22 and 6000.0.84 dark catalogs: colours, borders, radii). Merged into the catalog by code
+   (EditorStyleSheets) while the "Unity 2022 theme" option is on; not an "Extensions" sheet, so it never applies by itself. */
+:root {
+    --unity-colors-app_toolbar-background: #191919;
+    --unity-colors-app_toolbar_button-background: #383838;
+    --unity-colors-app_toolbar_button-background-hover: #424242;
+    --unity-colors-app_toolbar_button-background-checked: #6A6A6A;
+    --unity-colors-app_toolbar_button-background-pressed: #6A6A6A;
+    --theme-app-toolbar-background-color: #191919;
+    --theme-app-toolbar-button-background-color: #383838;
+    --theme-app-toolbar-button-background-color-checked: #6A6A6A;
+    --theme-app-toolbar-button-background-color-hover: #424242;
+    --theme-app-toolbar-dropdown-background-color-hover: #424242;
+    --unity-theme-background-color-83: #6A6A6A;
+    --theme-prefab-text-color-disabled: rgba(210, 210, 210, 0.404);
+}
+
+/* Dock areas: 2022 drew a #282828 tab header over a #191919 dock. Unity 6 no longer colours the header style, so
+   the dock background (what shows behind the tabs) takes the header grey instead. */
+.dockarea { background-color: #282828; }
+.dockHeader {
+    background-color: #282828;
+    border-color: #232323;
+    border-top-width: 0;
+    border-right-width: 0;
+    border-bottom-width: 1px;
+    border-left-width: 0;
+    border-top-left-radius: 3px;
+    border-top-right-radius: 3px;
+    border-bottom-left-radius: 0;
+    border-bottom-right-radius: 0;
+}
+
+/* Tabs: bottom line when unselected, side lines when selected */
+.dragtab { border-color: #232323; border-top-width: 0; border-right-width: 0; border-bottom-width: 1px; border-left-width: 0; }
+.dragtab:checked { border-color: #232323; border-top-width: 0; border-right-width: 1px; border-bottom-width: 0; border-left-width: 1px; }
+.dragtab:active { border-right-width: 1px; border-bottom-width: 1px; border-left-width: 1px; }
+.dragtab-first { border-color: #232323; border-top-width: 0; border-right-width: 0; border-bottom-width: 1px; border-left-width: 0; }
+.dragtab-first:checked { border-color: #232323; border-top-width: 0; border-right-width: 1px; border-bottom-width: 0; border-left-width: 0; }
+.dragtab-first:active { border-right-width: 1px; border-bottom-width: 1px; }
+
+/* Main toolbar style buttons (play group etc.) */
+.AppToolbar { background-color: #191919; }
+
+.AppCommand { background-color: #383838; border-color: #191919; border-bottom-color: #222222; border-top-width: 1px; border-right-width: 1px; border-bottom-width: 1px; border-left-width: 1px; }
+.AppCommand:hover { background-color: #424242; }
+.AppCommand:active { background-color: #6A6A6A; }
+.AppCommand:checked { background-color: #6A6A6A; }
+.AppCommand:focus { border-color: #3A79BB; border-top-width: 1px; border-right-width: 1px; border-bottom-width: 1px; border-left-width: 1px; }
+
+.AppCommandLeft { background-color: #383838; border-color: #191919; border-bottom-color: #222222; border-right-color: #222222; border-top-width: 1px; border-right-width: 1px; border-bottom-width: 1px; border-left-width: 1px; }
+.AppCommandLeft:hover { background-color: #424242; }
+.AppCommandLeft:active { background-color: #6A6A6A; }
+.AppCommandLeft:checked { background-color: #6A6A6A; }
+.AppCommandLeft:focus { border-color: #3A79BB; border-top-width: 1px; border-right-width: 1px; border-bottom-width: 1px; border-left-width: 1px; }
+
+.AppCommandLeftOn { border-color: #191919; border-bottom-color: #222222; border-right-color: #222222; border-top-width: 1px; border-right-width: 1px; border-bottom-width: 1px; border-left-width: 1px; }
+
+.AppCommandMid { background-color: #383838; border-color: #191919; border-bottom-color: #222222; border-right-color: #222222; border-top-width: 1px; border-right-width: 1px; border-bottom-width: 1px; border-left-width: 0; }
+.AppCommandMid:hover { background-color: #424242; }
+.AppCommandMid:active { background-color: #6A6A6A; }
+.AppCommandMid:checked { background-color: #6A6A6A; }
+.AppCommandMid:focus { border-color: #3A79BB; border-top-width: 1px; border-right-width: 1px; border-bottom-width: 1px; border-left-width: 1px; }
+
+.AppCommandRight { background-color: #383838; border-color: #191919; border-bottom-color: #222222; border-top-width: 1px; border-right-width: 1px; border-bottom-width: 1px; border-left-width: 0; }
+.AppCommandRight:hover { background-color: #424242; }
+.AppCommandRight:active { background-color: #6A6A6A; }
+.AppCommandRight:checked { background-color: #6A6A6A; }
+.AppCommandRight:focus { border-color: #3A79BB; border-top-width: 1px; border-right-width: 1px; border-bottom-width: 1px; border-left-width: 1px; }
+
+.AppToolbarButtonLeft { background-color: #383838; }
+.AppToolbarButtonLeft:hover { background-color: #424242; }
+.AppToolbarButtonLeft:active { background-color: #6A6A6A; }
+.AppToolbarButtonLeft:checked { background-color: #6A6A6A; }
+.AppToolbarButtonLeft:focus { background-color: #424242; }
+.AppToolbarButtonRight { background-color: #383838; }
+.AppToolbarButtonRight:hover { background-color: #424242; }
+.AppToolbarButtonRight:active { background-color: #6A6A6A; }
+.AppToolbarButtonRight:checked { background-color: #6A6A6A; }
+.AppToolbarButtonRight:focus { background-color: #424242; }
+
+.DropDown { background-color: #383838; }
+.DropDown:hover { background-color: #424242; }
+.OffsetDropDown { background-color: #383838; }
+.OffsetDropDown:hover { background-color: #424242; }
+
+/* Pane menu, lock and icon buttons: 2022 hover was #505050 with square corners */
+.IconButton:hover { background-color: #505050; }
+.IconButton:checked { background-color: #505050; }
+.IN-LockButton:hover { background-color: #505050; }
+.PaneOptions:hover { background-color: #505050; }
+.IconButton { border-top-left-radius: 0; border-top-right-radius: 0; border-bottom-left-radius: 0; border-bottom-right-radius: 0; }
+.IN-LockButton { border-top-left-radius: 0; border-top-right-radius: 0; border-bottom-left-radius: 0; border-bottom-right-radius: 0; }
+.PaneOptions { border-top-left-radius: 0; border-top-right-radius: 0; border-bottom-left-radius: 0; border-bottom-right-radius: 0; }

@@ -1,0 +1,24 @@
+{
+    "name": "Ivaj.ClassicEditor.Harmony",
+    "rootNamespace": "Ivaj.ClassicEditor.Patches",
+    "references": [],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": false,
+    "defineConstraints": [
+        "CLASSIC_EDITOR_HARMONY"
+    ],
+    "versionDefines": [
+        {
+            "name": "com.vrchat.base",
+            "expression": "0.0.0",
+            "define": "CLASSIC_EDITOR_HARMONY"
+        }
+    ],
+    "noEngineReferences": false
+}

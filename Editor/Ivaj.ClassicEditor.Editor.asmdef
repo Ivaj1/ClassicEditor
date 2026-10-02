@@ -1,0 +1,16 @@
+{
+    "name": "Ivaj.ClassicEditor.Editor",
+    "rootNamespace": "Ivaj.ClassicEditor",
+    "references": [],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": false,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

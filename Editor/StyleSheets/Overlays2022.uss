@@ -1,0 +1,26 @@
+/* Unity 2022.3 overlay toolbar sizes, applied over Unity 6's overlays (Scene view tools etc.) while the "Unity 2022
+   theme colours and toolbar" option is on (Theme2022). Only the rules Unity 6 changed, back to their
+   2022.3.22 OverlayCommon / EditorToolbarCommon values. Added by code to every overlay canvas; the #unity-overlay-canvas prefix makes them win over Unity's rules. */
+
+/* Unity 6 fixed vertical toolbars to 43px with 37px buttons; 2022 sized them to their content */
+#unity-overlay-canvas .overlay-layout--toolbar-vertical {
+    width: auto;
+}
+
+#unity-overlay-canvas .overlay-layout--toolbar-vertical .unity-toolbar-overlay {
+    width: 100%;
+}
+
+#unity-overlay-canvas .overlay-layout--toolbar-vertical .unity-editor-toolbar-element {
+    width: auto;
+}
+
+#unity-overlay-canvas .unity-toolbar-overlay {
+    align-items: center;
+}
+
+/* Unity 6: 1px borders */
+#unity-overlay-canvas .unity-toolbar-button,
+#unity-overlay-canvas .unity-toolbar-toggle {
+    border-width: 0.5px;
+}

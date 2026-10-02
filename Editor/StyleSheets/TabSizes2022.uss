@@ -1,0 +1,15 @@
+/* Classic Editor: Unity 2022.3 tab sizes for Unity 6's IMGUI style catalog, merged in by code (EditorStyleSheets) only
+   while the "Unity 2022 tab sizes" patch is active (the 19px tab rows themselves are patched in DockArea's code).
+
+   - "dragtab": Unity 2022 height 20, padding 7 7 0 0 / Unity 6 height 25, padding 9 0 3 3. The tab label is drawn
+     with a copy of that style, so with Unity 6's values its text sits ~2px lower and its icon further right.
+   - Pane menu / lock button offset from the top of the tab row: 2022 1px (floating 0) / Unity 6 4px (floating 3).
+   - Maximum tab width: 2022 172px / Unity 6 200px. */
+:root {
+    --window-generic-menu-top-offset: 1px;
+    --window-floating-generic-menu-top-offset: 0;
+}
+
+.tab { max-width: 172px; }
+.dragtab { height: 20px; padding-left: 7px; padding-right: 7px; padding-top: 0; padding-bottom: 0; }
+.dragtab-first { height: 20px; padding-left: 7px; padding-right: 7px; padding-top: 0; padding-bottom: 0; }

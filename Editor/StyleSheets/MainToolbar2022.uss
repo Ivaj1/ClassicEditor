@@ -1,0 +1,94 @@
+/* Unity 2022.3 main toolbar layout and colours, applied over Unity 6's main toolbar while the "Unity 2022 theme
+   colours" option is on (Theme2022). Values from the 2022.3.22 MainToolbarCommon / EditorToolbarCommon /
+   MainToolbarDark style sheets. Not an extension sheet: it is only added to the toolbar by code. */
+
+/* Unity 6 adds 7px of padding around the whole toolbar; 2022 padded each zone by 5px vertically, 6px horizontally */
+.unity-editor-main-toolbar .unity-editor-toolbar-container {
+    padding: 0;
+}
+
+.unity-editor-main-toolbar .unity-editor-toolbar-container__zone {
+    padding: 5px 6px 5px 6px;
+    align-items: stretch;
+}
+
+.unity-editor-main-toolbar #ToolbarZoneLeftAlign {
+    padding-left: 6px;
+}
+
+.unity-editor-main-toolbar #ToolbarZonePlayMode > .unity-editor-toolbar {
+    height: 20px;
+    margin-top: 0;
+    margin-bottom: 0;
+}
+
+/* Buttons: boxed #383838 with a #191919 border and 2px corners (Unity 6: transparent, 4px corners) */
+.unity-editor-main-toolbar .unity-toolbar-button,
+.unity-editor-main-toolbar .unity-toolbar-toggle,
+.unity-editor-main-toolbar #PlayMode .unity-toolbar-button,
+.unity-editor-main-toolbar #PlayMode .unity-toolbar-toggle {
+    background-color: rgb(56, 56, 56);
+    border-color: rgb(25, 25, 25);
+    border-width: 0.5px;
+    border-radius: 2px;
+    height: 20px;
+    margin: 0 1.5px 0 1.5px;
+    padding: 0 4px 0 4px;
+}
+
+.unity-editor-main-toolbar .unity-toolbar-button:hover:enabled,
+.unity-editor-main-toolbar .unity-toolbar-toggle:hover:enabled,
+.unity-editor-main-toolbar #PlayMode .unity-toolbar-button:hover:enabled,
+.unity-editor-main-toolbar #PlayMode .unity-toolbar-toggle:hover:enabled {
+    background-color: rgb(66, 66, 66);
+}
+
+.unity-editor-main-toolbar .unity-toolbar-button:active,
+.unity-editor-main-toolbar .unity-toolbar-toggle:active,
+.unity-editor-main-toolbar .unity-toolbar-button:checked,
+.unity-editor-main-toolbar .unity-toolbar-toggle:checked,
+.unity-editor-main-toolbar #PlayMode .unity-toolbar-button:active,
+.unity-editor-main-toolbar #PlayMode .unity-toolbar-toggle:active,
+.unity-editor-main-toolbar #PlayMode .unity-toolbar-button:checked,
+.unity-editor-main-toolbar #PlayMode .unity-toolbar-toggle:checked,
+.unity-editor-main-toolbar #PlayMode .unity-toolbar-button:hover:checked:enabled,
+.unity-editor-main-toolbar #PlayMode .unity-toolbar-toggle:checked:hover:enabled {
+    background-color: rgb(106, 106, 106);
+}
+
+/* Play / Pause / Step sit together as one strip in 2022 */
+.unity-editor-main-toolbar #PlayMode .unity-toolbar-button,
+.unity-editor-main-toolbar #PlayMode .unity-toolbar-toggle {
+    margin: 0;
+    border-radius: 0;
+}
+
+/* Dropdown sizes and text alignment Unity 6 changed (2022.3.22 EditorToolbarCommon) */
+.unity-editor-main-toolbar .unity-editor-toolbar-element__label {
+    -unity-text-align: middle-left;
+}
+
+.unity-editor-main-toolbar #AccountDropdown {
+    padding-right: 1px;
+}
+
+.unity-editor-main-toolbar #AccountDropdown > TextElement {
+    margin-left: 4px;
+    margin-right: 4px;
+}
+
+.unity-editor-main-toolbar .unity-icon-account {
+    margin-right: 2px;
+}
+
+.unity-editor-main-toolbar #LayoutDropdown {
+    padding-right: 1px;
+}
+
+/* The Layers dropdown added by ToolbarLayers2022 (2022's #LayersDropdown) */
+.unity-editor-main-toolbar #ClassicEditorLayersDropdown {
+    min-width: 80px;
+    max-width: 200px;
+    padding-left: 3px;
+    padding-right: 1px;
+}
