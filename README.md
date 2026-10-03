@@ -45,8 +45,8 @@ Each part is also a separate option.
 
 ### VRChat Creator Companion (VCC) / ALCOM
 
-1. Add the repository: open the **[listing page](https://ivaj.github.io/ClassicEditor/)** and click **Add to VCC**, or in
-   Settings > Packages > Add Repository, paste `https://ivaj.github.io/ClassicEditor/index.json`.
+1. Add the repository: open the **[listing page](https://ivaj1.github.io/ClassicEditor/)** and click **Add to VCC**, or in
+   Settings > Packages > Add Repository, paste `https://ivaj1.github.io/ClassicEditor/index.json`.
 2. In your project, add **Classic Editor**.
 
 ### Unity Package Manager
@@ -54,7 +54,7 @@ Each part is also a separate option.
 **Window > Package Manager > + > Add package from git URL...** and paste:
 
 ```
-https://github.com/Ivaj/ClassicEditor.git
+https://github.com/Ivaj1/ClassicEditor.git
 ```
 
 Add `#1.0.0` (or any other version tag) at the end to pin a version.

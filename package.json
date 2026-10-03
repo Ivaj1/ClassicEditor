@@ -6,12 +6,12 @@
   "description": "The Unity 2022 editor look on Unity 6 (theme, toolbar, tabs, floating windows), plus a compact top bar with the toolbar in the menu bar and dark Windows title bars and menus. Every option is a per-user preference: Edit > Preferences > Classic Editor. Windows only.",
   "author": {
     "name": "Ivaj",
-    "url": "https://github.com/Ivaj"
+    "url": "https://github.com/Ivaj1"
   },
   "license": "MIT",
-  "documentationUrl": "https://github.com/Ivaj/ClassicEditor#readme",
-  "changelogUrl": "https://github.com/Ivaj/ClassicEditor/blob/main/CHANGELOG.md",
-  "licensesUrl": "https://github.com/Ivaj/ClassicEditor/blob/main/LICENSE.md",
+  "documentationUrl": "https://github.com/Ivaj1/ClassicEditor#readme",
+  "changelogUrl": "https://github.com/Ivaj1/ClassicEditor/blob/main/CHANGELOG.md",
+  "licensesUrl": "https://github.com/Ivaj1/ClassicEditor/blob/main/LICENSE.md",
   "keywords": [
     "editor",
     "theme",
